@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07111f">
+<title>Gol Certo</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#07111f;color:#fff;font-family:Arial,sans-serif}
+header{padding:22px 18px;background:#0c1b2c;border-bottom:1px solid #20354b}
+.logo{font-size:27px;font-weight:bold;color:#36dc91}
+.logo span{color:white}
+.sub{color:#9aafc2;font-size:12px;margin-top:5px}
+nav{display:flex;justify-content:space-around;background:#102238;padding:15px 3px;position:sticky;top:0}
+nav button{background:none;border:0;color:#aab9c9;font-weight:bold;font-size:12px}
+nav button.active{color:#36dc91}
+main{padding:17px}
+h2{font-size:19px}
+.date{color:#9aafc2;font-size:13px}
+.section{margin-top:25px}
+.card{background:#102238;border:1px solid #203b53;border-radius:12px;padding:15px;margin:12px 0}
+.league{font-size:12px;color:#36dc91;margin-bottom:13px}
+.match{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.team{font-weight:bold;font-size:13px;flex:1}
+.score{text-align:center;font-size:20px;font-weight:bold}
+.status{font-size:10px;color:#36dc91;margin-top:5px}
+.tag{background:#173d36;color:#49e6a0;padding:5px 8px;border-radius:6px;font-size:10px}
+button.action{background:#36dc91;color:#07111f;border:0;padding:12px;border-radius:8px;font-weight:bold;width:100%;margin-top:10px}
+.item{padding:13px 0;border-bottom:1px solid #263a4e;color:#d5e0eb}
+.hidden{display:none}
+footer{text-align:center;padding:25px;color:#71869a;font-size:11px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">⚽ GOL <span>CERTO</span></div>
+<div class="sub">Futebol, estatísticas e análises em um só lugar</div>
+</header>
+
+<nav>
+<button class="active" onclick="show('inicio',this)">INÍCIO</button>
+<button onclick="show('jogos',this)">JOGOS</button>
+<button onclick="show('ligas',this)">LIGAS</button>
+<button onclick="show('analise',this)">ANÁLISES</button>
+<button onclick="show('premium',this)">PREMIUM</button>
+</nav>
+
+<main>
+<section id="inicio">
+<h2>Bem-vindo ao Gol Certo!</h2>
+<div class="date">Sua central de futebol</div>
+<div class="section">
+<h2>⚽ Destaques</h2>
+<div class="card">
+<div class="league">GOL CERTO • DEMONSTRAÇÃO</div>
+<h3>Seu futebol começa aqui!</h3>
+<p style="color:#aab9c9;font-size:13px">Acompanhe campeonatos, resultados, estatísticas e análises de partidas.</p>
+</div>
+</div>
+<div class="section">
+<h2>📊 Nossos recursos</h2>
+<div class="item">⚽ Resultados ao vivo</div>
+<div class="item">🏆 Campeonatos nacionais e internacionais</div>
+<div class="item">📈 Estatísticas dos times</div>
+<div class="item">🎯 Análise de gols: +0.5, +1.5 e +2.5</div>
+<div class="item">⭐ Área Premium</div>
+</div>
+</section>
+
+<section id="jogos" class="hidden">
+<h2>⚽ Jogos</h2>
+<p class="date">Área preparada para receber partidas e resultados da API.</p>
+<div class="card">
+<div class="league">DEMONSTRAÇÃO</div>
+<div class="match">
+<div class="team">Time A</div>
+<div class="score">0 × 0</div>
+<div class="team" style="text-align:right">Time B</div>
+</div>
+<div class="status">Exemplo visual — não é resultado ao vivo</div>
+</div>
+</section>
+
+<section id="ligas" class="hidden">
+<h2>🏆 Campeonatos</h2>
+<p class="date">Categorias profissionais e de base</p>
+<div class="card">
+<div class="item">🇧🇷 Brasileirão Série A e B</div>
+<div class="item">🇧🇷 Brasileirão Série C e D</div>
+<div class="item">🇧🇷 Categorias Sub-20 e inferiores</div>
+<div class="item">🏴 Premier League</div>
+<div class="item">🇪🇸 La Liga</div>
+<div class="item">🌍 Champions League</div>
+<div class="item">🇩🇪 Bundesliga</div>
+<div class="item">🇮🇹 Serie A</div>
+<div class="item">🌍 Outros campeonatos do mundo</div>
+</div>
+</section>
+
+<section id="analise" class="hidden">
+<h2>📊 Análises de jogos</h2>
+<div class="card">
+<h3>Mercados de gols</h3>
+<div class="item">Mais de 0.5 gols</div>
+<div class="item">Mais de 1.5 gols</div>
+<div class="item">Mais de 2.5 gols</div>
+<p style="font-size:12px;color:#aab9c9">As probabilidades serão calculadas com estatísticas reais quando a integração de dados estiver pronta.</p>
+</div>
+</section>
+
+<section id="premium" class="hidden">
+<h2>⭐ Gol Certo Premium</h2>
+<div class="card">
+<h3>Versão gratuita</h3>
+<p style="color:#aab9c9">Acesso a jogos, campeonatos e estatísticas básicas.</p>
+</div>
+<div class="card">
+<h3 style="color:#36dc91">Versão Premium</h3>
+<p style="color:#aab9c9">Análises avançadas, estatísticas completas e recursos exclusivos.</p>
+<button class="action" onclick="alert('Assinaturas serão configuradas em uma próxima etapa!')">EM BREVE</button>
+</div>
+</section>
+</main>
+<footer>GOL CERTO © 2026 • Futebol com inteligência</footer>
+<script>
+function show(id,btn){
+document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
